@@ -1,0 +1,284 @@
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe.config
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.pdb
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.dll
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.dll
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.dll
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.dll
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.dll
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.dll
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.dll
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.dll
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.xml
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.xml
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.xml
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.xml
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.xml
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.xml
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.xml
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.xml
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.AssemblyReference.cache
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.resources
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Properties.Resources.resources
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.GenerateResource.cache
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.CoreCompileInputs.cache
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStr.B42A793B.Up2Date
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.exe
+C:\Users\manal\OneDrive\Desktop\MusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.pdb
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe.config
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.pdb
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.dll
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.dll
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.dll
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.dll
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.dll
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.dll
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.dll
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.dll
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.xml
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.xml
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.xml
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.xml
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.xml
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.xml
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.xml
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.xml
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.AssemblyReference.cache
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.resources
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Properties.Resources.resources
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.GenerateResource.cache
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.CoreCompileInputs.cache
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStr.B42A793B.Up2Date
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.exe
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.pdb
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Resource.resources
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.fr-CA.resources
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\obj\Debug\fr-CA\MusicStreamingService.resources.dll
+C:\Users\ayakh\Downloads\UpdatedMusicStreamingService\UpdatedMusicStreamingService\MusicStreamingService\MusicStreamingService\bin\Debug\fr-CA\MusicStreamingService.resources.dll
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe.config
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.pdb
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\fr-CA\MusicStreamingService.resources.dll
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.dll
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.dll
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.dll
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.dll
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.dll
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.dll
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.dll
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.dll
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.xml
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.xml
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.xml
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.xml
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.xml
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.xml
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.xml
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.xml
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.AssemblyReference.cache
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.resources
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Properties.Resources.resources
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Resource.resources
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.fr-CA.resources
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.GenerateResource.cache
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.CoreCompileInputs.cache
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\obj\Debug\fr-CA\MusicStreamingService.resources.dll
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStr.B42A793B.Up2Date
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.exe
+C:\Users\manal\Downloads\MusicStreamingService (2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.pdb
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe.config
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.pdb
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\fr-CA\MusicStreamingService.resources.dll
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.dll
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.dll
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.dll
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.dll
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.dll
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.dll
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.dll
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.dll
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.xml
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.xml
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.xml
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.xml
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.xml
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.xml
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.xml
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.xml
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.AssemblyReference.cache
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.resources
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Properties.Resources.resources
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Resource.resources
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.fr-CA.resources
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.GenerateResource.cache
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.CoreCompileInputs.cache
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\obj\Debug\fr-CA\MusicStreamingService.resources.dll
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStr.B42A793B.Up2Date
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.exe
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.pdb
+C:\Users\manal\Downloads\MusicStreamingService v(2)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.StartForm.resources
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe.config
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.pdb
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\fr-CA\MusicStreamingService.resources.dll
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.dll
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.dll
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.dll
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.dll
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.dll
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.dll
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.dll
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.dll
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.xml
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.xml
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.xml
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.xml
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.xml
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.xml
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.xml
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.xml
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.AssemblyReference.cache
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.resources
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Properties.Resources.resources
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Resource.resources
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.StartForm.resources
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.fr-CA.resources
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.GenerateResource.cache
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.CoreCompileInputs.cache
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\fr-CA\MusicStreamingService.resources.dll
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStr.B42A793B.Up2Date
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.exe
+C:\Users\manal\Downloads\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.pdb
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe.config
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.pdb
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\fr-CA\MusicStreamingService.resources.dll
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.dll
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.dll
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.dll
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.dll
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.dll
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.dll
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.dll
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.dll
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.xml
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.xml
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.xml
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.xml
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.xml
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.xml
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.xml
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.xml
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.AssemblyReference.cache
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.resources
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Properties.Resources.resources
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Resource.resources
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.StartForm.resources
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.fr-CA.resources
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.GenerateResource.cache
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.CoreCompileInputs.cache
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\fr-CA\MusicStreamingService.resources.dll
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStr.B42A793B.Up2Date
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.exe
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.pdb
+C:\Users\ayakh\Downloads\MusicStreamingService goodVersion (2)\MusicStreamingService goodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.StartForm.fr-CA.resources
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe.config
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.pdb
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\fr-CA\MusicStreamingService.resources.dll
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.dll
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.dll
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.dll
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.dll
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.dll
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.dll
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.dll
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.dll
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.xml
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.xml
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.xml
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.xml
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.xml
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.xml
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.xml
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.xml
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.AssemblyReference.cache
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.resources
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Properties.Resources.resources
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Resource.resources
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.StartForm.resources
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.fr-CA.resources
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.StartForm.fr-CA.resources
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.GenerateResource.cache
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.CoreCompileInputs.cache
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\obj\Debug\fr-CA\MusicStreamingService.resources.dll
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStr.B42A793B.Up2Date
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.exe
+C:\Users\manal\Downloads\MusicStreamingService (1)\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.pdb
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe.config
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.exe
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\MusicStreamingService.pdb
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\fr-CA\MusicStreamingService.resources.dll
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.dll
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.dll
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.dll
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.dll
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.dll
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.dll
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.dll
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.dll
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.xml
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Asio.xml
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Core.xml
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Midi.xml
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.Wasapi.xml
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinForms.xml
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\NAudio.WinMM.xml
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.AccessControl.xml
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.AssemblyReference.cache
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.resources
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Properties.Resources.resources
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.Resource.resources
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.StartForm.resources
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.MusicStreamingGUI.fr-CA.resources
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.StartForm.fr-CA.resources
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.GenerateResource.cache
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.csproj.CoreCompileInputs.cache
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\fr-CA\MusicStreamingService.resources.dll
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStr.B42A793B.Up2Date
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.exe
+C:\Users\manal\Downloads\MusicStreamingService lasrGoodVersion\MusicStreamingService\MusicStreamingService\obj\Debug\MusicStreamingService.pdb
